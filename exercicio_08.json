@@ -1,0 +1,23 @@
+[
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-03 22:05:48",
+    "file": "exercicio_08.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 22:08:10",
+    "file": "exercicio_08.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-03 22:08:34",
+    "file": "exercicio_08.js",
+    "line": 6,
+    "column": 13
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-02-27 20:05:07",
+    "file": "domingos.js",
+    "line": 3,
+    "column": 11
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 20:06:06",
+    "file": "domingos.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 20:08:10",
+    "file": "domingos.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-02-27 20:09:03",
+    "file": "domingos.js",
+    "line": 2,
+    "column": 7
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-02-27 20:09:08",
+    "file": "domingos.js",
+    "line": 2,
+    "column": 16
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 20:09:46",
+    "file": "domingos.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-02-27 20:16:23",
+    "file": "domingos.js",
+    "line": 3,
+    "column": 11
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-02-27 20:18:11",
+    "file": "domingos.js",
+    "line": 3,
+    "column": 29
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 20:24:02",
+    "file": "domingos.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 20:27:40",
+    "file": "domingos.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-02-27 20:41:00",
+    "file": "domingos.js",
+    "line": 1,
+    "column": 17
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-02-27 20:44:36",
+    "file": "domingos.js",
+    "line": 2,
+    "column": 24
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 20:46:32",
+    "file": "domingos.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 22:23:38",
+    "file": "domingos.js",
+    "line": 12,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-27 22:26:35",
+    "file": "domingos.js",
+    "line": 15,
+    "column": 1
+  }
+]

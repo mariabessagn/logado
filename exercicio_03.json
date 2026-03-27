@@ -1,0 +1,23 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-02-24 22:12:23",
+    "file": "exercicio_03.js",
+    "line": 1,
+    "column": 13
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-24 22:13:26",
+    "file": "exercicio_03.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-02-24 22:13:40",
+    "file": "exercicio_03.js",
+    "line": 4,
+    "column": 1
+  }
+]

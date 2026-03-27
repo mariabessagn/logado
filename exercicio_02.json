@@ -1,0 +1,37 @@
+[
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-02-24 21:55:10",
+    "file": "exercicio_02.js",
+    "line": 1,
+    "column": 19
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-02-24 22:00:30",
+    "file": "exercicio_02.js",
+    "line": 3,
+    "column": 8
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-02-24 22:01:46",
+    "file": "exercicio_02.js",
+    "line": 3,
+    "column": 8
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-02-24 22:05:10",
+    "file": "exercicio_02.js",
+    "line": 3,
+    "column": 37
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-02-24 22:06:28",
+    "file": "exercicio_02.js",
+    "line": 1,
+    "column": 19
+  }
+]

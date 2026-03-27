@@ -1,0 +1,30 @@
+[
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-20 19:45:47",
+    "file": "espalhamento_minimo.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "Math",
+    "timestamp": "2026-03-20 19:45:55",
+    "file": "espalhamento_minimo.js",
+    "line": 2,
+    "column": 7
+  },
+  {
+    "keyword": "min",
+    "timestamp": "2026-03-20 19:46:03",
+    "file": "espalhamento_minimo.js",
+    "line": 2,
+    "column": 12
+  },
+  {
+    "keyword": "min",
+    "timestamp": "2026-03-20 19:47:23",
+    "file": "espalhamento_minimo.js",
+    "line": 2,
+    "column": 12
+  }
+]

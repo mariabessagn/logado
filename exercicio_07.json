@@ -1,0 +1,37 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-03 21:30:10",
+    "file": "exercicio_07.js",
+    "line": 1,
+    "column": 13
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-03 21:30:49",
+    "file": "exercicio_07.js",
+    "line": 1,
+    "column": 22
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-03 21:35:42",
+    "file": "exercicio_07.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-03 21:50:49",
+    "file": "exercicio_07.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 21:53:07",
+    "file": "exercicio_07.js",
+    "line": 7,
+    "column": 1
+  }
+]

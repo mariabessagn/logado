@@ -1,0 +1,23 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-06 21:56:43",
+    "file": "decremento.js",
+    "line": 1,
+    "column": 13
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 21:58:27",
+    "file": "decremento.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 21:59:41",
+    "file": "decremento.js",
+    "line": 3,
+    "column": 5
+  }
+]
